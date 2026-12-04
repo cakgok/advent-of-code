@@ -5,6 +5,6 @@
 .vscode/
 
 # input.txt
-input.txt
+input*
 */input.txt
 */92.cpp
